@@ -9,15 +9,15 @@ I'm a software engineer based in Seattle. I work at [OpenAI](https://openai.com/
 
 In the past I cofounded [Secta AI](https://secta.ai/), worked at [Replit](https://replit.com/site/careers) and [Facebook](/leaving-facebook) building mobile apps, developer efficiency tools, React Native, Oculus and Messenger.
 
-I write about technology and side projects. Here are some featured posts:
+I write about technology and side projects. Here are my latest posts:
 
 <div class="related-posts">
   <ul>
-    {% for post in site.posts %}{% if post.featured %}
+    {% for post in site.posts limit:5 %}
     <li>
        <a href="{{ post.url }}">{{ post.title }}</a>
     </li>
-    {% endif %}{% endfor %}
+    {% endfor %}
   </ul>
 </div>
 

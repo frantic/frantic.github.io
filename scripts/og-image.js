@@ -223,7 +223,8 @@ function generateOG(title, style) {
         n = n1 * 0.5 + n2 * 0.3 + n3 * 0.2;
       }
 
-      const weight = Math.floor(n * 7); // 0-6
+      // Peak density (n === 1) belongs to the filled block, not a seventh index.
+      const weight = Math.min(6, Math.floor(n * 7));
       const cx = MARGIN_X + c * cellW + Math.floor(cellW / 2);
       const cy = MARGIN_Y + r * cellH + Math.floor(cellH / 2);
       drawGlyph(pixels, W, cx, cy, cellW, cellH, weight);
